@@ -147,6 +147,62 @@
     "sha256": "f62fe471e42385e535a137ccaffa7f1a2960d36cb9c187815e77ed1d87d5044c"
   },
   {
+    "path": "assets/eksterior/sungai/dermaga-belok.glb",
+    "bytes": 13640,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "1b0303d71372c34cde4918d6836464e1fbb3c935b037924cf2dfd1b139c1255c"
+  },
+  {
+    "path": "assets/eksterior/sungai/dermaga-kampung.glb",
+    "bytes": 121792,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "5af7dd1e13f9194463c8b72435682ebdb6ad7ac00a940ad4373a151bb62858d8"
+  },
+  {
+    "path": "assets/eksterior/sungai/dermaga-lurus.glb",
+    "bytes": 13640,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "553cac4c247fef0c7b473db5d95935e6b3d78e11208729c7ef563cd6ee2d5e83"
+  },
+  {
+    "path": "assets/eksterior/sungai/dermaga-simpang3.glb",
+    "bytes": 11072,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "d208cb6c5386356c4b74ff923433368f52e87ee61bff91b6906e1219a1cacb01"
+  },
+  {
+    "path": "assets/eksterior/sungai/dermaga-simpang4.glb",
+    "bytes": 10208,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "fe4d902f3c6d3517155b08ee058afa2b50b1bcb06d985934794ea266e15ac36c"
+  },
+  {
+    "path": "assets/eksterior/sungai/dermaga-t.glb",
+    "bytes": 101152,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "06c40a359e8174852ca59d2d32d56ecc8ce4b3f391462d109d450dc03061f9f2"
+  },
+  {
+    "path": "assets/eksterior/sungai/dermaga-tangga.glb",
+    "bytes": 24912,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "920fb20649e0c5963f3ba97ed18a1e61e119f8d1c3ae19110d95f8c87ce34fc3"
+  },
+  {
+    "path": "assets/eksterior/sungai/dermaga-ujung.glb",
+    "bytes": 16324,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "ed8d5f6f348b368ece8ad3e9bb0e88cba1e790f868d76349962fb15c0c4f2931"
+  },
+  {
     "path": "assets/eksterior/sungai/dermaga.glb",
     "bytes": 34852,
     "meshes": 1,
@@ -175,11 +231,200 @@
     "sha256": "382f3cb519fca388a804b8a0b849d4abd6e0adaea394fbb91f2c10d31377d30f"
   },
   {
+    "path": "assets/eksterior/vegetasi/bakau.glb",
+    "bytes": 50008,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "fa2d41553f4629f3c057f656aead6f19cfc58017b4118a64b47b919c0f343efd"
+  },
+  {
+    "path": "assets/eksterior/vegetasi/bambu.glb",
+    "bytes": 83596,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "11577916acae9e851d29488f0f4f581dc36437b0ab89cb5627e9b7221802b30f"
+  },
+  {
+    "path": "assets/eksterior/vegetasi/durian.glb",
+    "bytes": 68648,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "6e9792225434fb6466b607009ee5579267c0e00eb872c0683d16132be9a1e2dd"
+  },
+  {
+    "path": "assets/eksterior/vegetasi/gelam-1.glb",
+    "bytes": 22440,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "ee28316910958755fb09bb41d3a533ae3ef1f9775e7ef06ecbf2489c6ceade26"
+  },
+  {
+    "path": "assets/eksterior/vegetasi/gelam-2.glb",
+    "bytes": 22440,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "20b162f0d35a9f4f0f88a6a3180b0c9fa8a564bd92911858215d813218028b7e"
+  },
+  {
+    "path": "assets/eksterior/vegetasi/gelam-3.glb",
+    "bytes": 22444,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "50038e3bc51e02cd53edcf50be39c82f6067067d3e92927fa63861449c9ec0ed"
+  },
+  {
+    "path": "assets/eksterior/vegetasi/gelam-4.glb",
+    "bytes": 22440,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "1da32a77ca7036a576dec669cae289bfb195762d1bac8743f04fa7fc4c9ebab8"
+  },
+  {
+    "path": "assets/eksterior/vegetasi/hamparan-teratai-1.glb",
+    "bytes": 34688,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "4ae81177b0577981231df058ce622f39c2be14e24b2950976a46f900eb055043"
+  },
+  {
+    "path": "assets/eksterior/vegetasi/hamparan-teratai-2.glb",
+    "bytes": 34692,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "0780ee7f73907b128fb93a4b4c74a8bc396d8af470bbeb9727a2299a16948b50"
+  },
+  {
+    "path": "assets/eksterior/vegetasi/hamparan-teratai-3.glb",
+    "bytes": 34696,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "21f6e48897b289b9bf71cfd17f3b03670f2876010cfb8aa05c9d6099b981a84a"
+  },
+  {
+    "path": "assets/eksterior/vegetasi/ilalang.glb",
+    "bytes": 7880,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "6f02465a3ff365bffcc83755a759bd6fc12a35dc3dd57e4667d00e50e101588f"
+  },
+  {
+    "path": "assets/eksterior/vegetasi/jeruk-sambas.glb",
+    "bytes": 87876,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "ab96fab14f684e8df1dfb74d00dd69721db9b7fb4d87fc74c459f37460b83f39"
+  },
+  {
+    "path": "assets/eksterior/vegetasi/kamboja.glb",
+    "bytes": 57428,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "18a67a4c67c33e6d4eda75953e45fd2c4a71fb69b55b3a9a858e6d2da171bf19"
+  },
+  {
+    "path": "assets/eksterior/vegetasi/karet.glb",
+    "bytes": 37864,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "a1c390b975b3c61fad7febe12d68a5989e8705f4f91516206d203831dcbb0f3a"
+  },
+  {
+    "path": "assets/eksterior/vegetasi/keladi.glb",
+    "bytes": 13668,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "7c63f5206fa91ef7917744d6c23e385c6789263f10be682eeae7e040d47b9748"
+  },
+  {
+    "path": "assets/eksterior/vegetasi/kelapa.glb",
+    "bytes": 19844,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "275682c8ff020c96c31f18fe5ea583897e8226b676aa45c4db79a2538e8ee864"
+  },
+  {
+    "path": "assets/eksterior/vegetasi/ketapang.glb",
+    "bytes": 57888,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "b2ade4ae0a0d8cc9b47e677ea794cdf01530b056cf3dc8f55c475c4e964fb9e2"
+  },
+  {
+    "path": "assets/eksterior/vegetasi/mangga.glb",
+    "bytes": 39832,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "058777a16f612632108adebc0560b35b2051d2da8b59994bcd6dae29d50c94f4"
+  },
+  {
+    "path": "assets/eksterior/vegetasi/nipah.glb",
+    "bytes": 37188,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "d927f5395955b2477ea48cf1fd4bbff7de7613bc29ba67ad4b4ed6e14d4ed586"
+  },
+  {
+    "path": "assets/eksterior/vegetasi/padi-menguning.glb",
+    "bytes": 34752,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "4046865e1693311ca4561a1765d1a48f7a577a605071d0eb1827c781b0d09ee7"
+  },
+  {
+    "path": "assets/eksterior/vegetasi/padi-muda.glb",
+    "bytes": 17852,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "f39d205f4538e31c59b3ad421d64277d4457a425552ae67d1e438f44027258e6"
+  },
+  {
+    "path": "assets/eksterior/vegetasi/pagar-hidup.glb",
+    "bytes": 30644,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "a162bfcf7f0e19cf9893dd284c3965924ee67af8a19a1079a722c20a9510e2f4"
+  },
+  {
     "path": "assets/eksterior/vegetasi/palem.glb",
     "bytes": 26260,
     "meshes": 1,
     "animations": [],
     "sha256": "e18296bbfa2011e7f2dc887c481a535af095343088743c1c88521e1df8d15173"
+  },
+  {
+    "path": "assets/eksterior/vegetasi/pinang.glb",
+    "bytes": 39388,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "345e120caa72bf606f3d5f404731a3e631399c157a73ab8972e9d4ab218790cb"
+  },
+  {
+    "path": "assets/eksterior/vegetasi/pisang.glb",
+    "bytes": 53396,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "d1587c763f8b7ac21b11b5fa61ccfa8fd6d26ee40d2a608ae581d120c5279afa"
+  },
+  {
+    "path": "assets/eksterior/vegetasi/pohon-rindang-1.glb",
+    "bytes": 28348,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "3b5898392fbd855a1cf8f9186c0ee077f788dbe3671ea4c0e57e4742f98a9be0"
+  },
+  {
+    "path": "assets/eksterior/vegetasi/pohon-rindang-2.glb",
+    "bytes": 28348,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "caab390bf0f01db302ed01c8016bab00a4623b7c84433e92c2a0544a1495d936"
+  },
+  {
+    "path": "assets/eksterior/vegetasi/pohon-rindang-3.glb",
+    "bytes": 28336,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "48a3fd4d33563abf4d90c29f29c727048add4b9ceb7cfe94c5070ce321c162ab"
   },
   {
     "path": "assets/eksterior/vegetasi/pohon.glb",
@@ -189,11 +434,283 @@
     "sha256": "a3d99ae5e39781227a856f072238f55ccd75440e6fe923c184334b75f8793823"
   },
   {
+    "path": "assets/eksterior/vegetasi/rumpun-air.glb",
+    "bytes": 9908,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "470be51d6970e480c33fb81ef0b1254d9284a7ed7a8952b0368b6a3f7f8f9ec1"
+  },
+  {
+    "path": "assets/eksterior/vegetasi/rumput-rawa-1.glb",
+    "bytes": 3860,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "b00a55f6d144957eb9c4b5dceef4a9254c95527bf134cc2ba3cb53edc4c71e77"
+  },
+  {
+    "path": "assets/eksterior/vegetasi/rumput-rawa-2.glb",
+    "bytes": 3852,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "474737f7bff9e2016e7eb77f78dd59de2556108ed489624b53d2e690be36fffe"
+  },
+  {
+    "path": "assets/eksterior/vegetasi/rumput-rawa-3.glb",
+    "bytes": 3860,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "c8821c8c9515aef0b4e0e751b57b84d37c0487a19898dc7fd82bfc156fba88a0"
+  },
+  {
+    "path": "assets/eksterior/vegetasi/sagu.glb",
+    "bytes": 39464,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "b0897943b59ed654b5119366a68c214dced0683af8bbd928a23a52aa691b028a"
+  },
+  {
+    "path": "assets/eksterior/vegetasi/sawit-condong.glb",
+    "bytes": 24992,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "d5ff262f46ec980cb82c45391254fca7045923e8c284379b5aa053a0af85ce82"
+  },
+  {
+    "path": "assets/eksterior/vegetasi/sawit.glb",
+    "bytes": 24920,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "80340635f6ec44431f54a886b61f5fedb13d3abda4f17dc0d757cf935c9472fb"
+  },
+  {
+    "path": "assets/eksterior/vegetasi/semak-1.glb",
+    "bytes": 19860,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "02c16d82999d8e98e79ddbacd1f00e45289af6ddf5119fba77e33c9350ac209f"
+  },
+  {
+    "path": "assets/eksterior/vegetasi/semak-2.glb",
+    "bytes": 19860,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "382d12d331c11bf3fa80368c53e81bf63af007ab5198743a72fd7273262446a4"
+  },
+  {
+    "path": "assets/eksterior/vegetasi/semak-3.glb",
+    "bytes": 19868,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "24c5a4f60ee2c25c5955d36fdf7ac5a33c8bccc453b22991705011fcd19ea0c4"
+  },
+  {
+    "path": "assets/eksterior/vegetasi/semak-4.glb",
+    "bytes": 19864,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "4ec1ab8809354e7857e4be9042c5e8ed20661e9f16b15596c21496b750167581"
+  },
+  {
     "path": "assets/eksterior/vegetasi/taman.glb",
     "bytes": 852952,
     "meshes": 1,
     "animations": [],
     "sha256": "22322df98f12f3ef3c32c304b60bbc824edfd7a6195a904a1544c374fc2c4621"
+  },
+  {
+    "path": "assets/eksterior/vegetasi/teratai-1.glb",
+    "bytes": 12856,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "fafbdcccc2b8d29c3f6c67b487a952cfc809ac3581b79bc8fdcbfec0489924d9"
+  },
+  {
+    "path": "assets/eksterior/vegetasi/teratai-2.glb",
+    "bytes": 12860,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "ebc16c7604b3c769bdf5bd47db1323d8e7590b1528091fde90aff233fa499c6f"
+  },
+  {
+    "path": "assets/eksterior/vegetasi/teratai-3.glb",
+    "bytes": 12856,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "5c1b343a3fe8ed3326fc1d65f07d9c682586afe4e593804561fd475816d745a8"
+  },
+  {
+    "path": "assets/hewan/ayam-betina.glb",
+    "bytes": 74984,
+    "meshes": 1,
+    "animations": [
+      "Jalan",
+      "Mematuk"
+    ],
+    "sha256": "3bcc3c9fdb422511826b327a731cff204dc7e090986bf76e60a5c364fcee9da2"
+  },
+  {
+    "path": "assets/hewan/ayam-jago.glb",
+    "bytes": 77484,
+    "meshes": 1,
+    "animations": [
+      "Jalan",
+      "Mematuk"
+    ],
+    "sha256": "612039cad925a67febd37402cd13a0e40f06323e8e8a31c975b9e91dc6f41d46"
+  },
+  {
+    "path": "assets/hewan/bebek.glb",
+    "bytes": 67644,
+    "meshes": 1,
+    "animations": [
+      "Jalan",
+      "Mematuk",
+      "Renang"
+    ],
+    "sha256": "a6004a87096d1f2d508cb03973ceecf934492896ccc52b447b26300663451b96"
+  },
+  {
+    "path": "assets/hewan/bekantan.glb",
+    "bytes": 179956,
+    "meshes": 1,
+    "animations": [
+      "Jalan",
+      "Diam",
+      "Duduk",
+      "Makan"
+    ],
+    "sha256": "1a6a6b3d0a087ac4ef80398bd9603b7b1c42b4c7fb61dc7471b1e819a810a68b"
+  },
+  {
+    "path": "assets/hewan/berang-berang.glb",
+    "bytes": 132412,
+    "meshes": 1,
+    "animations": [
+      "Jalan",
+      "Diam",
+      "Renang",
+      "Berdiri"
+    ],
+    "sha256": "f64eacc6d8b4a35faaaab3def2c7accfbffdfd14289c09cc46d0bd0cb0817470"
+  },
+  {
+    "path": "assets/hewan/biawak.glb",
+    "bytes": 145484,
+    "meshes": 1,
+    "animations": [
+      "Jalan",
+      "Diam",
+      "Renang"
+    ],
+    "sha256": "131a29ec9f145e1182e0b6ef74787548cef61e4709163e98ab26e409445b7ed5"
+  },
+  {
+    "path": "assets/hewan/buaya-muara.glb",
+    "bytes": 164468,
+    "meshes": 1,
+    "animations": [
+      "Renang",
+      "Jalan",
+      "Menganga",
+      "Sambar"
+    ],
+    "sha256": "76a8edd7b49c7aa02c1a609aba2cad44bce37b5a4345cddd207872e8e910d38c"
+  },
+  {
+    "path": "assets/hewan/enggang.glb",
+    "bytes": 110196,
+    "meshes": 1,
+    "animations": [
+      "Terbang",
+      "Hinggap"
+    ],
+    "sha256": "6b5a09c094c5593a33664be3f118cc8f04c212218bcb9df9deab91c5a1f7b399"
+  },
+  {
+    "path": "assets/hewan/hiu-banteng.glb",
+    "bytes": 96396,
+    "meshes": 1,
+    "animations": [
+      "Renang",
+      "Sambar"
+    ],
+    "sha256": "7d41924d20bf2d5580dbc521a6f591ebaf6d2c367fb0fc5f8fd8614b767f0953"
+  },
+  {
+    "path": "assets/hewan/kambing.glb",
+    "bytes": 105328,
+    "meshes": 1,
+    "animations": [
+      "Jalan",
+      "Diam",
+      "Makan"
+    ],
+    "sha256": "5ad6270ededf0d3958d65bad91aebb78d17a70bd83e2e260a207991a6291847a"
+  },
+  {
+    "path": "assets/hewan/kucing.glb",
+    "bytes": 107808,
+    "meshes": 1,
+    "animations": [
+      "Jalan",
+      "Diam"
+    ],
+    "sha256": "4537e1a2e7d47e1f6339f034b660c8d1f0088cf6739eb22ffb2e553c05dee9d2"
+  },
+  {
+    "path": "assets/hewan/macan-dahan.glb",
+    "bytes": 166340,
+    "meshes": 1,
+    "animations": [
+      "Jalan",
+      "Diam",
+      "Mengaum"
+    ],
+    "sha256": "e275c63d1a4c316fc9f1c89d94ad24f9e18b9d62070b0be9c8e884ca92afa14f"
+  },
+  {
+    "path": "assets/hewan/monyet.glb",
+    "bytes": 146164,
+    "meshes": 1,
+    "animations": [
+      "Jalan",
+      "Diam",
+      "Duduk",
+      "Makan"
+    ],
+    "sha256": "17b755bbd8949e374145384873556f0e00274f7d6bf9fadd21b778cbe3c544d3"
+  },
+  {
+    "path": "assets/hewan/penyu.glb",
+    "bytes": 82104,
+    "meshes": 1,
+    "animations": [
+      "Renang",
+      "Merangkak"
+    ],
+    "sha256": "09bd1189cd9ab0623c50e39836a107414df1a97b8082c0a2a4774d529e999c69"
+  },
+  {
+    "path": "assets/hewan/sapi.glb",
+    "bytes": 113520,
+    "meshes": 1,
+    "animations": [
+      "Jalan",
+      "Diam",
+      "Makan"
+    ],
+    "sha256": "7ee94003998ec4ecbf295aefba2504f574f5349f1b9ca4fec74bb80669c9b348"
+  },
+  {
+    "path": "assets/hewan/ular-sawah.glb",
+    "bytes": 125096,
+    "meshes": 1,
+    "animations": [
+      "Melata",
+      "AngkatKepala",
+      "Sambar"
+    ],
+    "sha256": "676891379e7c60bb0a407672507d0335c7abacfd1605de6d54d58e160bae3bd6"
   },
   {
     "path": "assets/interior/jami/komponen/beduk.glb",
@@ -917,11 +1434,326 @@
     "sha256": "ecd898766c1675a4834b04384d025f38f8166e113a796e7a206d28431f6889ad"
   },
   {
+    "path": "assets/kendaraan/gerobak-dorong-diam.glb",
+    "bytes": 66252,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "4102a0daada366e3b2be8921040b9894c7be346ad597cf8c4bb133132c11df28"
+  },
+  {
+    "path": "assets/kendaraan/gerobak-dorong-kosong-diam.glb",
+    "bytes": 49740,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "ee90e4597074689ceca98464a64579b8ec0293de626b28139cff5bd85162dee7"
+  },
+  {
+    "path": "assets/kendaraan/gerobak-dorong-kosong.glb",
+    "bytes": 73004,
+    "meshes": 3,
+    "animations": [],
+    "sha256": "811d17bfe5bac885981906b1d9ac4a105a255d56bbf2fe98b4ed57e13e63202a"
+  },
+  {
+    "path": "assets/kendaraan/gerobak-dorong.glb",
+    "bytes": 96724,
+    "meshes": 3,
+    "animations": [],
+    "sha256": "a644bbc8730ea32ba59d73b04e24a30684b948d57a42827729317944ffc092b3"
+  },
+  {
+    "path": "assets/kendaraan/kapal-motor-diam.glb",
+    "bytes": 41072,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "1add701cf124f3afe8aca3249f65e9d3042fd287c8a58b18b3b70710b4d80781"
+  },
+  {
+    "path": "assets/kendaraan/kapal-motor.glb",
+    "bytes": 58704,
+    "meshes": 3,
+    "animations": [],
+    "sha256": "4781511480f4a3a820b8de23aa2d9d0256a88c2ab703336434dc15f970543b90"
+  },
+  {
+    "path": "assets/kendaraan/komponen/atap-nelayan.glb",
+    "bytes": 11568,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "1644b0462eb58a9c0f6af2883e36b531d65820110739714c787f91b0f78f5f0f"
+  },
+  {
+    "path": "assets/kendaraan/komponen/atap-perahu.glb",
+    "bytes": 5676,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "48592b299ff6d320284fab7a48fb287d799c33725ede4d75fc1ab6d2a07ea276"
+  },
+  {
+    "path": "assets/kendaraan/komponen/bak-kayu.glb",
+    "bytes": 24964,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "cd1a317998d209faf7e162d67eb075ff93fee27e21bb076c0bbf0e5e52dbb646"
+  },
+  {
+    "path": "assets/kendaraan/komponen/bak-pikap.glb",
+    "bytes": 9384,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "29a42dff418018c9fd70789fd01036316d6d3a7fabcd98bd74be759ef6659567"
+  },
+  {
+    "path": "assets/kendaraan/komponen/bak-terbuka.glb",
+    "bytes": 9392,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "124e3b92f3ccf163d9579d446a4ee2b8739774d9458f4b7421d965a7c8edb223"
+  },
+  {
+    "path": "assets/kendaraan/komponen/dayung.glb",
+    "bytes": 5396,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "a8c33904f1918257f0f6ca04d0aab7573cf179e8a71cb767e984aa468e8a8b94"
+  },
+  {
+    "path": "assets/kendaraan/komponen/gerobak-dasar.glb",
+    "bytes": 23784,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "7a69fae8828aa85e30d096ed1748def0da3e3741ae766be27542001f97c3eaf8"
+  },
+  {
+    "path": "assets/kendaraan/komponen/jaring-tumpuk.glb",
+    "bytes": 11200,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "a5be7562efa319fe3a37bea33d3710cabb5c33855f7ab06c671e9152f6010690"
+  },
+  {
+    "path": "assets/kendaraan/komponen/jok-perahu.glb",
+    "bytes": 4180,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "4fc8212b37a216846491b12fd7cf69e421742ceb5afc92fe22b39ddfc40b1ab8"
+  },
+  {
+    "path": "assets/kendaraan/komponen/konsol-kemudi.glb",
+    "bytes": 6780,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "22728dd2f70a9eef5821eac670cc47244fff14d854d6b52b1ca718302608926c"
+  },
+  {
+    "path": "assets/kendaraan/komponen/lambung-cepat.glb",
+    "bytes": 11072,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "7b1fccf02c93de3d1bf37045befa5b36dd7910315760b2ea4a8e64c862aa6a12"
+  },
+  {
+    "path": "assets/kendaraan/komponen/lambung-kayu.glb",
+    "bytes": 16756,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "703f72ce1d3d641a20bef20c433b9fe3f71b9fa89900aba698a85b9dfb662a79"
+  },
+  {
+    "path": "assets/kendaraan/komponen/lambung-nelayan.glb",
+    "bytes": 14364,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "03b3a13efec4b77076b488ed21b881421bd2a7367bc6bc91225b7734e5c050b4"
+  },
+  {
+    "path": "assets/kendaraan/komponen/mesin-ekor-panjang.glb",
+    "bytes": 8288,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "c5fb65420a72c008dfd8593c8ea21e37ebc12e4605465f72e5e16f2236361633"
+  },
+  {
+    "path": "assets/kendaraan/komponen/mesin-ekor-rendah.glb",
+    "bytes": 8288,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "e05eb20ddf658abfd48774a74b004cc57857dc804b981c65a7dea4244a641820"
+  },
+  {
+    "path": "assets/kendaraan/komponen/mesin-tempel.glb",
+    "bytes": 9272,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "90feda3cbb8bf2cb4db1d5b2392228cedd28d83e396f4ce5cc8934eb8b156659"
+  },
+  {
+    "path": "assets/kendaraan/komponen/muatan-karung.glb",
+    "bytes": 16868,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "fda608a8c43925711f5be8341adcf5e96664a93b13000c62bc95127720b55444"
+  },
+  {
+    "path": "assets/kendaraan/komponen/muatan-peti-ikan.glb",
+    "bytes": 12800,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "ec840b092cbe0c35053163792d0b661ad148636d745c49540794efe3b95a07de"
+  },
+  {
+    "path": "assets/kendaraan/komponen/pikap-dasar.glb",
+    "bytes": 24216,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "65660778577522d88ed3f453004f9d528e2578382033f4ed4f5a77ec2a4dc836"
+  },
+  {
+    "path": "assets/kendaraan/komponen/rangka-roda-tiga.glb",
+    "bytes": 24716,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "d2e6c74af844e4954bd1e09ae417e7eae570459d67d1ef56cbd0db9b9bc7b656"
+  },
+  {
+    "path": "assets/kendaraan/komponen/roda-gerobak.glb",
+    "bytes": 14640,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "5c03dd5435761fbde4a1a425b765b9de06d9f12fc81ac94ef8efde1737b26c6e"
+  },
+  {
+    "path": "assets/kendaraan/komponen/roda-mobil.glb",
+    "bytes": 6324,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "b2c3d62aa2cd90ce1589ec7b0674c5f52733c258d818cc5ad52a62c4110f2990"
+  },
+  {
+    "path": "assets/kendaraan/komponen/roda-truk.glb",
+    "bytes": 6328,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "f3cb18371b0ed2dc86fcfcf10b18c83321510353cac6490ca2bb3e06d7beca1b"
+  },
+  {
+    "path": "assets/kendaraan/komponen/roda.glb",
+    "bytes": 6316,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "e40c36d2644e3fc5ea56a135267fe42d40972eb8a6ce8ec3c0bf28ad698361b0"
+  },
+  {
+    "path": "assets/kendaraan/komponen/truk-dasar.glb",
+    "bytes": 22700,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "a55b9ec2cf401beabdcbcc7c84aca963319ed6df4d37bbc0b9d4edb097133d6b"
+  },
+  {
+    "path": "assets/kendaraan/motor-roda-tiga-diam.glb",
+    "bytes": 52116,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "884f65160dd41aefd7ae6b8dad5b8940e416d40e2130e016698452d1894a1ba8"
+  },
+  {
+    "path": "assets/kendaraan/motor-roda-tiga-kosong-diam.glb",
+    "bytes": 41696,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "35806bd228850cf05f27730e809b75bac5d117772fbe3908e5241fd6005b1078"
+  },
+  {
+    "path": "assets/kendaraan/motor-roda-tiga-kosong.glb",
+    "bytes": 62828,
+    "meshes": 5,
+    "animations": [],
+    "sha256": "52f92083ec07bbf07c8d01867439f4f8dce1f704077a2db034290b9e93aadc47"
+  },
+  {
+    "path": "assets/kendaraan/motor-roda-tiga.glb",
+    "bytes": 77492,
+    "meshes": 5,
+    "animations": [],
+    "sha256": "b092b379b0206dc52b6af563b30df6fa186dd059fb5b3618b4e31233377f15d2"
+  },
+  {
+    "path": "assets/kendaraan/perahu-kayu-diam.glb",
+    "bytes": 20484,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "933db4a9c146c8ad1453d1429d3e7067083cb8dc2154096e5174e3a87b96c133"
+  },
+  {
+    "path": "assets/kendaraan/perahu-kayu-mesin-diam.glb",
+    "bytes": 27740,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "988509e54d0db6b204271fd243f8ed5bc4b09cae4d198c7e09ef029ad49e583f"
+  },
+  {
+    "path": "assets/kendaraan/perahu-kayu-mesin.glb",
+    "bytes": 39732,
+    "meshes": 4,
+    "animations": [],
+    "sha256": "78f95bbf2666a7a187ac9aa1d4f89abb599fc67a1de5daf8df8ce3182fd1a0ae"
+  },
+  {
+    "path": "assets/kendaraan/perahu-kayu.glb",
+    "bytes": 28028,
+    "meshes": 2,
+    "animations": [],
+    "sha256": "1a0a367ef7f0023d21162e24e22a64575ff86fcbde7428bd14998616430f9e97"
+  },
+  {
     "path": "assets/kendaraan/perahu-motor.glb",
     "bytes": 19312,
     "meshes": 10,
     "animations": [],
     "sha256": "df9c134020429f092297f7de37a7ec9dd9438f8b4c175e104725a698486e556e"
+  },
+  {
+    "path": "assets/kendaraan/perahu-nelayan-diam.glb",
+    "bytes": 40280,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "5b61ea85034e8eb5be05e875396283affbea7dc444aef567ad42f47813915365"
+  },
+  {
+    "path": "assets/kendaraan/perahu-nelayan.glb",
+    "bytes": 57792,
+    "meshes": 3,
+    "animations": [],
+    "sha256": "f418c9073918b682f240182435d04dc31e0666b95abb2c566c5b4976642612bc"
+  },
+  {
+    "path": "assets/kendaraan/pikap-diam.glb",
+    "bytes": 50396,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "6af0cba4da4502d3a552f0dfae5698261581cfa2b2f49199ab53927a49223fc2"
+  },
+  {
+    "path": "assets/kendaraan/pikap-ikan-diam.glb",
+    "bytes": 60208,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "0a0290802cb9350ddf9141518cc57238f53524a1510bef55c95f7ddb79da394e"
+  },
+  {
+    "path": "assets/kendaraan/pikap-ikan.glb",
+    "bytes": 89728,
+    "meshes": 5,
+    "animations": [],
+    "sha256": "f504ee69fee4029648041f2d607459cfa81161d52313d455ea93a4719c39192c"
+  },
+  {
+    "path": "assets/kendaraan/pikap.glb",
+    "bytes": 75032,
+    "meshes": 5,
+    "animations": [],
+    "sha256": "a9d11841921e039c9492e3f30bdf5a131495228d4f0a83353c9f9365d114c9f8"
   },
   {
     "path": "assets/kendaraan/sampan.glb",
@@ -936,6 +1768,62 @@
     "meshes": 39,
     "animations": [],
     "sha256": "6c45ce668211346957ff433f8651be84214b510545dc325d44314dd409cf9fc9"
+  },
+  {
+    "path": "assets/kendaraan/speedboat-atap-diam.glb",
+    "bytes": 32192,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "b0acecad259632e71408eece98ec0dfab822b6ffaea2db6db4ee673b3874d3a4"
+  },
+  {
+    "path": "assets/kendaraan/speedboat-atap.glb",
+    "bytes": 45556,
+    "meshes": 3,
+    "animations": [],
+    "sha256": "de75a2f860f08abd937b6c98fb17268ff6f4ee34f846c5ba340e0a7926f7a1f5"
+  },
+  {
+    "path": "assets/kendaraan/speedboat-diam.glb",
+    "bytes": 28148,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "d4a01a074bd962eb168ab38c70e3eee5b159fb755efa224de70686fe69d8fe0c"
+  },
+  {
+    "path": "assets/kendaraan/speedboat.glb",
+    "bytes": 39492,
+    "meshes": 3,
+    "animations": [],
+    "sha256": "c95587a83d0d93a4b3df4d91d7621e03ec83ae3f57a8d3adb08606f1fdb777a5"
+  },
+  {
+    "path": "assets/kendaraan/truk-kecil-diam.glb",
+    "bytes": 65116,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "2432d6094c76873f8ab204580939af1f4da6a7764d18175b5bd696de0c05c819"
+  },
+  {
+    "path": "assets/kendaraan/truk-kecil-karung-diam.glb",
+    "bytes": 96828,
+    "meshes": 1,
+    "animations": [],
+    "sha256": "9e79d301f4f9927268b3e7aa6507a11282ec7678a55bd1d2e9084684149fa153"
+  },
+  {
+    "path": "assets/kendaraan/truk-kecil-karung.glb",
+    "bytes": 144620,
+    "meshes": 5,
+    "animations": [],
+    "sha256": "63358daece9ac9a288b688e7a82fc6db4476ac86f211dfb2bcbd52bb37a41188"
+  },
+  {
+    "path": "assets/kendaraan/truk-kecil.glb",
+    "bytes": 97072,
+    "meshes": 5,
+    "animations": [],
+    "sha256": "6ab1420b0760abb33288b7b8acc2db24c34ff6110303e262c00221f2f34e3f7b"
   },
   {
     "path": "assets/mancing/alat/ember.glb",

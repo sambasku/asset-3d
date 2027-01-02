@@ -8,7 +8,7 @@ Engine game: **Godot 4.8** di [`dev/godot/`](dev/godot/). Three.js di `dev/game/
 
 Sesi online memakai **relay Rust** di repo terpisah [`sambasku/relay`](https://github.com/sambasku/relay). API hanya mengeluarkan tiket. Relay yang meneruskan posisi dan chat pemain.
 
-Koleksi 154 model GLB dan tiga berkas Blender untuk dunia isometrik Sambas. [Katalog JSON](catalog.json) mencatat ukuran, jumlah mesh, animasi, dan SHA-256 setiap GLB.
+Koleksi 273 model GLB dan tiga berkas Blender untuk dunia isometrik Sambas. [Katalog JSON](catalog.json) mencatat ukuran, jumlah mesh, animasi, dan SHA-256 setiap GLB.
 
 | Folder | Isi |
 | --- | --- |
@@ -18,7 +18,8 @@ Koleksi 154 model GLB dan tiga berkas Blender untuk dunia isometrik Sambas. [Kat
 | [Eksterior](assets/eksterior) | Keraton, masjid, kampung, vegetasi, sungai, dan bangku senja |
 | [Interior](assets/interior) | Rumah, ruang Keraton, masjid empat pintu, dan komponen terpisah |
 | [Karakter](assets/karakter) | NPC dan variasi busana statis |
-| [Kendaraan](assets/kendaraan) | Sepeda, sampan, dan perahu motor |
+| [Kendaraan](assets/kendaraan) | Sepeda, sampan, perahu, speedboat, kapal motor, pikap, truk, motor roda tiga, gerobak, dan komponennya |
+| [Hewan](assets/hewan) | 16 hewan beranimasi: ternak, peliharaan, satwa liar, dan hewan buas |
 | [Mancing](assets/mancing) | Ikan, kael, perlengkapan, ikon inventori, dan usulan data |
 | [Prototipe web](dev/README.md) | Three.js. Jangan dikembangkan |
 
