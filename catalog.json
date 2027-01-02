@@ -1964,17 +1964,17 @@
   },
   {
     "path": "assets/runtime/danau-sebedang.glb",
-    "bytes": 11727500,
-    "meshes": 228,
+    "bytes": 12561756,
+    "meshes": 246,
     "animations": [],
-    "sha256": "e3200edaa06093c01b4142b6af5b484a2250c834135f4f9b9b98a7c5a7cdb65f"
+    "sha256": "ff3ad3d8393ec4c1a8d6893bff0f3d28561605dde47f9c9a8c073163c8d16698"
   },
   {
     "path": "assets/runtime/geratak-sabo.glb",
-    "bytes": 4663604,
-    "meshes": 118,
+    "bytes": 5704984,
+    "meshes": 140,
     "animations": [],
-    "sha256": "ceb44983a0da8d8bc03382f6256ad653010d1dfd802d1efd7b70544474745916"
+    "sha256": "1304472e30ab2d97e5d29873ba25e0a7439ad552f642f51640fc24202d4bff81"
   },
   {
     "path": "assets/runtime/jami.glb",
